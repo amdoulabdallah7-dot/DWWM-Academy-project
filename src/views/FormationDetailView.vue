@@ -56,7 +56,13 @@ const similaires = computed(() => {
         <div class="container">
           <div class="row g-5">
             <div class="col-lg-5">
-              <img :src="formation.image" :alt="formation.titre" class="img-fluid rounded-4 shadow mb-4 w-100" />
+              <img
+                :src="formation.image"
+                :alt="formation.titre"
+                class="img-fluid rounded-4 shadow mb-4 w-100"
+                style="object-fit:cover;max-height:320px"
+                @error="e => e.target.src = `https://placehold.co/800x500/6c757d/fff?text=${encodeURIComponent(formation.titre)}`"
+              />
               <div class="card border-0 shadow-sm rounded-4">
                 <div class="card-body p-4">
                   <h5 class="fw-bold mb-4 text-primary">Résumé de la formation</h5>
@@ -136,7 +142,13 @@ const similaires = computed(() => {
           <div class="row g-4">
             <div v-for="f in similaires" :key="f.id" class="col-md-4">
               <div class="card h-100 border-0 shadow-sm formation-card">
-                <img :src="f.image" :alt="f.titre" class="card-img-top" />
+                <img
+                  :src="f.image"
+                  :alt="f.titre"
+                  class="card-img-top"
+                  style="height:160px;object-fit:cover"
+                  @error="e => e.target.src = `https://placehold.co/800x500/6c757d/fff?text=${encodeURIComponent(f.titre)}`"
+                />
                 <div class="card-body">
                   <h6 class="card-title fw-bold">{{ f.titre }}</h6>
                   <p class="text-muted small">{{ f.duree }} &middot; {{ f.prix.toLocaleString("fr-FR") }} &euro;</p>

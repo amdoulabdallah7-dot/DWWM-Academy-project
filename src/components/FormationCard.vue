@@ -29,6 +29,8 @@ const niveau = computed(() => niveauConfig[props.formation.niveau] || { class: '
         :alt="formation.titre"
         class="card-img-top"
         loading="lazy"
+        style="width:100%;height:100%;object-fit:cover"
+        @error="e => e.target.src = `https://placehold.co/800x500/6c757d/fff?text=${encodeURIComponent(formation.titre)}`"
       />
       <span class="badge position-absolute top-0 end-0 m-2 fs-6 rounded-pill" :class="niveau.class">
         <i :class="`bi ${niveau.icon} me-1`"></i>{{ formation.niveau }}

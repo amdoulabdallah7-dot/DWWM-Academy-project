@@ -6,7 +6,7 @@ export const formations = [
     duree: "12 mois",
     niveau: "Débutant",
     prix: 3500,
-    image: "https://picsum.photos/seed/dwwm1/800/500"
+    image: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&h=500&q=80"
   },
   {
     id: 2,
@@ -15,7 +15,7 @@ export const formations = [
     duree: "18 mois",
     niveau: "Intermédiaire",
     prix: 4500,
-    image: "https://picsum.photos/seed/cda2/800/500"
+    image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&h=500&q=80"
   },
   {
     id: 3,
@@ -24,7 +24,7 @@ export const formations = [
     duree: "3 mois",
     niveau: "Intermédiaire",
     prix: 2200,
-    image: "https://picsum.photos/seed/react3/800/500"
+    image: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=800&h=500&q=80"
   },
   {
     id: 4,
@@ -33,7 +33,7 @@ export const formations = [
     duree: "2 mois",
     niveau: "Intermédiaire",
     prix: 1800,
-    image: "https://picsum.photos/seed/vue4/800/500"
+    image: "https://images.unsplash.com/photo-1627398242454-45a1465c2479?auto=format&fit=crop&w=800&h=500&q=80"
   },
   {
     id: 5,
@@ -42,7 +42,7 @@ export const formations = [
     duree: "6 semaines",
     niveau: "Intermédiaire",
     prix: 1500,
-    image: "https://picsum.photos/seed/node5/800/500"
+    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&h=500&q=80"
   },
   {
     id: 6,
@@ -51,7 +51,7 @@ export const formations = [
     duree: "4 mois",
     niveau: "Avancé",
     prix: 2800,
-    image: "https://picsum.photos/seed/python6/800/500"
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&h=500&q=80"
   },
   {
     id: 7,
@@ -60,7 +60,7 @@ export const formations = [
     duree: "6 semaines",
     niveau: "Débutant",
     prix: 1200,
-    image: "https://picsum.photos/seed/uxui7/800/500"
+    image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&h=500&q=80"
   },
   {
     id: 8,
@@ -69,7 +69,7 @@ export const formations = [
     duree: "2 mois",
     niveau: "Intermédiaire",
     prix: 2000,
-    image: "https://picsum.photos/seed/cyber8/800/500"
+    image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&h=500&q=80"
   },
   {
     id: 9,
@@ -78,7 +78,7 @@ export const formations = [
     duree: "3 mois",
     niveau: "Avancé",
     prix: 3000,
-    image: "https://picsum.photos/seed/devops9/800/500"
+    image: "https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?auto=format&fit=crop&w=800&h=500&q=80"
   },
   {
     id: 10,
@@ -87,6 +87,6 @@ export const formations = [
     duree: "4 semaines",
     niveau: "Débutant",
     prix: 800,
-    image: "https://picsum.photos/seed/sql10/800/500"
+    image: "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&w=800&h=500&q=80"
   }
 ]
